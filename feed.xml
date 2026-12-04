@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/dev_to_high_reactions_rss/feed.xml</id>
   <title>DEV Top filtered</title>
-  <updated>2026-12-03T11:24:13+00:00</updated>
+  <updated>2026-12-04T11:36:26+00:00</updated>
   <link rel="self" href="https://komasayuki.github.io/dev_to_high_reactions_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/dev_to_high_reactions_rss/index.html"/>
   <subtitle>DEV Top articles filtered by reactions threshold</subtitle>
@@ -28,6 +28,13 @@
     <summary type="html">Reactions: public 247 / positive 247&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/georgekobaidze&quot;&gt;Giorgi Kobaidze&lt;/a&gt;&lt;br/&gt;Published: 2026-10-01T18:02:38Z&lt;br/&gt;Tags: python, showdev, github, design&lt;br/&gt;Description: I just wanted a custom profile. I completely overcooked it.  Don&apos;t feel like reading? Fair. But...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5146876</id>
+    <title>Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era</title>
+    <link rel="alternate" href="https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8"/>
+    <updated>2026-11-30T08:33:45+00:00</updated>
+    <summary type="html">Reactions: public 239 / positive 239&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sylwia-lask&quot;&gt;Sylwia Laskowska&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T08:33:45Z&lt;br/&gt;Tags: discuss, career, leadership, beginners&lt;br/&gt;Description: There&apos;s a lot of talk about how AI is changing the job market and how coding agents can now do things...</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:4971955</id>
     <title>We&apos;re Building AI to Replace Ourselves. What&apos;s the Plan?</title>
     <link rel="alternate" href="https://dev.to/sylwia-lask/were-building-ai-to-replace-ourselves-whats-the-plan-4oll"/>
@@ -47,13 +54,6 @@
     <link rel="alternate" href="https://dev.to/georgekobaidze/promise-delivered-welcome-to-the-dev-hall-of-fame-65-authors-65-masterpieces-15fa"/>
     <updated>2026-10-18T11:58:20+00:00</updated>
     <summary type="html">Reactions: public 225 / positive 225&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/georgekobaidze&quot;&gt;Giorgi Kobaidze&lt;/a&gt;&lt;br/&gt;Published: 2026-10-18T10:55:38Z&lt;br/&gt;Tags: community, discuss, showdev, writing&lt;br/&gt;Description: Status: Promise delivered ✅              The Doors Are Open   A little over a month ago, I published...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5146876</id>
-    <title>Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era</title>
-    <link rel="alternate" href="https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8"/>
-    <updated>2026-11-30T08:33:45+00:00</updated>
-    <summary type="html">Reactions: public 219 / positive 219&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sylwia-lask&quot;&gt;Sylwia Laskowska&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T08:33:45Z&lt;br/&gt;Tags: discuss, career, leadership, beginners&lt;br/&gt;Description: There&apos;s a lot of talk about how AI is changing the job market and how coding agents can now do things...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5018815</id>
@@ -280,6 +280,13 @@
     <summary type="html">Reactions: public 136 / positive 136&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/gramli&quot;&gt;Daniel Balcarek&lt;/a&gt;&lt;br/&gt;Published: 2026-11-26T08:03:09Z&lt;br/&gt;Tags: ai, productivity, watercooler, discuss&lt;br/&gt;Description: There is something strangely nostalgic about November 2026.  GTA VI has finally arrived after 13...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5139530</id>
+    <title>🍲 Welcome to the OSS Potluck Party! 🎉</title>
+    <link rel="alternate" href="https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl"/>
+    <updated>2026-11-29T13:42:07+00:00</updated>
+    <summary type="html">Reactions: public 134 / positive 134&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/nyaomaru&quot;&gt;nyaomaru&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T13:42:07Z&lt;br/&gt;Tags: opensource, discuss, watercooler, necoz&lt;br/&gt;Description: Hoi hoi! 👋  It&apos;s event week at Necoz, so we&apos;re taking a little break from our usual weekly news....</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:4985077</id>
     <title>An AI Testing Presentation Became the Final Push for Organizational Change at My Company</title>
     <link rel="alternate" href="https://dev.to/xulingfeng/an-ai-testing-presentation-became-the-final-push-for-organizational-change-at-my-company-12ag"/>
@@ -322,18 +329,18 @@
     <summary type="html">Reactions: public 125 / positive 125&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/xulingfeng&quot;&gt;xulingfeng&lt;/a&gt;&lt;br/&gt;Published: 2026-11-23T07:09:21Z&lt;br/&gt;Tags: discuss, career, programming, management&lt;br/&gt;Description: An Ancient Idea in a Digital World     It&apos;s 1:30 a.m.  The café is still open, although only a few...</summary>
   </entry>
   <entry>
-    <id>tag:dev.to,2026:5139530</id>
-    <title>🍲 Welcome to the OSS Potluck Party! 🎉</title>
-    <link rel="alternate" href="https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl"/>
-    <updated>2026-11-29T13:42:07+00:00</updated>
-    <summary type="html">Reactions: public 124 / positive 124&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/nyaomaru&quot;&gt;nyaomaru&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T13:42:07Z&lt;br/&gt;Tags: opensource, discuss, watercooler, necoz&lt;br/&gt;Description: Hoi hoi! 👋  It&apos;s event week at Necoz, so we&apos;re taking a little break from our usual weekly news....</summary>
-  </entry>
-  <entry>
     <id>tag:dev.to,2026:4954082</id>
     <title>Every Codebase Has a &apos;// DO NOT TOUCH&apos; File. I Built an AI Necromancer to Summon the Ghost of the Developer Who Wrote It 💀🔮</title>
     <link rel="alternate" href="https://dev.to/dj29/every-codebase-has-a-do-not-touch-file-i-built-an-ai-necromancer-to-summon-the-ghost-of-the-2no5"/>
     <updated>2026-10-31T19:40:09+00:00</updated>
     <summary type="html">Reactions: public 124 / positive 124&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/dj29&quot;&gt;Dhruv Jani&lt;/a&gt;&lt;br/&gt;Published: 2026-10-31T17:57:27Z&lt;br/&gt;Tags: devchallenge, hf26challenge, opensource, ai&lt;br/&gt;Description: This is a submission for the Hacktoberfest Open-Source AI Challenge Week 4: Ghost in the Machine    ...</summary>
+  </entry>
+  <entry>
+    <id>tag:dev.to,2026:5153695</id>
+    <title>is-kit Reached 200 Stars ⭐🎉 It&apos;s No Longer Just My Project!</title>
+    <link rel="alternate" href="https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f"/>
+    <updated>2026-12-02T17:50:13+00:00</updated>
+    <summary type="html">Reactions: public 123 / positive 123&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/nyaomaru&quot;&gt;nyaomaru&lt;/a&gt;&lt;br/&gt;Published: 2026-12-02T17:50:13Z&lt;br/&gt;Tags: typescript, opensource, webdev, frontend&lt;br/&gt;Description: Hoi hoi!👋  YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐                                 ...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5117518</id>
@@ -420,6 +427,13 @@
     <summary type="html">Reactions: public 117 / positive 117&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/xulingfeng&quot;&gt;xulingfeng&lt;/a&gt;&lt;br/&gt;Published: 2026-10-27T16:46:17Z&lt;br/&gt;Tags: ai, discuss, programming, career&lt;br/&gt;Description: Make empty what is already empty. Let doubt breed inside doubt. — The 36 Stratagems, The Empty Fort...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5119621</id>
+    <title>🗓️ Monthly Dev Report: November 2026</title>
+    <link rel="alternate" href="https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml"/>
+    <updated>2026-12-01T15:03:42+00:00</updated>
+    <summary type="html">Reactions: public 116 / positive 116&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/francistrdev&quot;&gt;FrancisTRᴅᴇᴠ&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T14:47:45Z&lt;br/&gt;Tags: discuss, community, devjournal, programming&lt;br/&gt;Description: Hey everyone! I bring you my development journey on what I have discovered, accomplishments for this...</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:5031577</id>
     <title>Dev Opportunity Radar #25: $120K+ Atlassian Hackathon, MLH Fellowship, and INSEAD AI Founder Sprint</title>
     <link rel="alternate" href="https://dev.to/devengers/dev-opportunity-radar-25-120k-atlassian-hackathon-mlh-fellowship-and-insead-ai-founder-sprint-m96"/>
@@ -427,11 +441,11 @@
     <summary type="html">Reactions: public 116 / positive 116&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hemapriya_kanagala&quot;&gt;Hemapriya Kanagala&lt;/a&gt;&lt;br/&gt;Published: 2026-11-13T18:28:11Z&lt;br/&gt;Tags: discuss, community, opportunities, resources&lt;br/&gt;Description: TL;DR  Welcome back to Dev Opportunity Radar! 💙  This is a weekly series where I share...</summary>
   </entry>
   <entry>
-    <id>tag:dev.to,2026:5153695</id>
-    <title>is-kit Reached 200 Stars ⭐🎉 It&apos;s No Longer Just My Project!</title>
-    <link rel="alternate" href="https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f"/>
-    <updated>2026-12-02T17:50:13+00:00</updated>
-    <summary type="html">Reactions: public 115 / positive 115&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/nyaomaru&quot;&gt;nyaomaru&lt;/a&gt;&lt;br/&gt;Published: 2026-12-02T17:50:13Z&lt;br/&gt;Tags: typescript, opensource, webdev, frontend&lt;br/&gt;Description: Hoi hoi!👋  YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐                                 ...</summary>
+    <id>tag:dev.to,2026:5144985</id>
+    <title>🐾 DEV Pet Corner #8: Show Us Your Pets!</title>
+    <link rel="alternate" href="https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0"/>
+    <updated>2026-11-29T14:14:24+00:00</updated>
+    <summary type="html">Reactions: public 115 / positive 115&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hemapriya_kanagala&quot;&gt;Hemapriya Kanagala&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T14:14:24Z&lt;br/&gt;Tags: discuss, community, watercooler, pets&lt;br/&gt;Description: TL;DR  DEV Pet Corner is back for another Sunday! It&apos;s a weekly series where we take a little break...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:4766339</id>
@@ -439,20 +453,6 @@
     <link rel="alternate" href="https://dev.to/devteam/what-was-your-win-this-week-4jli"/>
     <updated>2026-10-02T13:00:00+00:00</updated>
     <summary type="html">Reactions: public 115 / positive 115&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/jess&quot;&gt;Jess Lee&lt;/a&gt;&lt;br/&gt;Published: 2026-10-02T13:00:00Z&lt;br/&gt;Tags: weeklyretro&lt;br/&gt;Description: 👋👋👋👋 Looking back on your week -- what was something you&apos;re proud of? All wins count -- big or small...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5119621</id>
-    <title>🗓️ Monthly Dev Report: November 2026</title>
-    <link rel="alternate" href="https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml"/>
-    <updated>2026-12-01T15:03:42+00:00</updated>
-    <summary type="html">Reactions: public 114 / positive 114&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/francistrdev&quot;&gt;FrancisTRᴅᴇᴠ&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T14:47:45Z&lt;br/&gt;Tags: discuss, community, devjournal, programming&lt;br/&gt;Description: Hey everyone! I bring you my development journey on what I have discovered, accomplishments for this...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5144985</id>
-    <title>🐾 DEV Pet Corner #8: Show Us Your Pets!</title>
-    <link rel="alternate" href="https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0"/>
-    <updated>2026-11-29T14:14:24+00:00</updated>
-    <summary type="html">Reactions: public 114 / positive 114&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hemapriya_kanagala&quot;&gt;Hemapriya Kanagala&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T14:14:24Z&lt;br/&gt;Tags: discuss, community, watercooler, pets&lt;br/&gt;Description: TL;DR  DEV Pet Corner is back for another Sunday! It&apos;s a weekly series where we take a little break...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:4943128</id>
@@ -585,7 +585,7 @@
     <title>The Third Cup: A Place to Land</title>
     <link rel="alternate" href="https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec"/>
     <updated>2026-12-03T11:24:13+00:00</updated>
-    <summary type="html">Reactions: public 103 / positive 103&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/xulingfeng&quot;&gt;xulingfeng&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T09:14:18Z&lt;br/&gt;Tags: discuss, career, programming, testing&lt;br/&gt;Description: A quiet afternoon, a delayed release, and a few questions left for another cup.              The...</summary>
+    <summary type="html">Reactions: public 104 / positive 104&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/xulingfeng&quot;&gt;xulingfeng&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T09:14:18Z&lt;br/&gt;Tags: discuss, career, programming, testing&lt;br/&gt;Description: A quiet afternoon, a delayed release, and a few questions left for another cup.              The...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5151123</id>
@@ -763,6 +763,13 @@
     <summary type="html">Reactions: public 93 / positive 93&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hemapriya_kanagala&quot;&gt;Hemapriya Kanagala&lt;/a&gt;&lt;br/&gt;Published: 2026-10-05T15:28:28Z&lt;br/&gt;Tags: discuss, community, career, mentalhealth&lt;br/&gt;Description: TL;DR  We usually see a job search as applying, interviewing, and hopefully getting an offer. But...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5153559</id>
+    <title>What to do when users create multiple accounts to abuse your AI</title>
+    <link rel="alternate" href="https://azelianouski.dev/post/users-multiple-accounts-ai/"/>
+    <updated>2026-11-30T18:12:02+00:00</updated>
+    <summary type="html">Reactions: public 92 / positive 92&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hiper2d&quot;&gt;Aliaksei Zelianouski&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T18:12:02Z&lt;br/&gt;Tags: ai, webdev, security, privacy&lt;br/&gt;Description: Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:4974671</id>
     <title>After 5 years, Wasp 1.0 is coming: a 6-month plan for our full-stack JS framework</title>
     <link rel="alternate" href="https://wasp.sh/blog/2026/10/20/wasp-1-0-is-coming"/>
@@ -917,13 +924,6 @@
     <summary type="html">Reactions: public 82 / positive 82&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/advikdivekar&quot;&gt;Advik Divekar&lt;/a&gt;&lt;br/&gt;Published: 2026-10-25T16:39:52Z&lt;br/&gt;Tags: tinker, hf26challenge, devchallenge, hacktoberfest&lt;br/&gt;Description: This is a submission for the Hacktoberfest Open-Source AI Challenge Week 3: Slow and Steady  N 86°29&apos;...</summary>
   </entry>
   <entry>
-    <id>tag:dev.to,2026:5153559</id>
-    <title>What to do when users create multiple accounts to abuse your AI</title>
-    <link rel="alternate" href="https://azelianouski.dev/post/users-multiple-accounts-ai/"/>
-    <updated>2026-11-30T18:12:02+00:00</updated>
-    <summary type="html">Reactions: public 81 / positive 81&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hiper2d&quot;&gt;Aliaksei Zelianouski&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T18:12:02Z&lt;br/&gt;Tags: ai, webdev, security, privacy&lt;br/&gt;Description: Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.</summary>
-  </entry>
-  <entry>
     <id>tag:dev.to,2026:4766472</id>
     <title>Welcome Thread - v399</title>
     <link rel="alternate" href="https://dev.to/sloan/welcome-thread-v400-fho"/>
@@ -931,11 +931,25 @@
     <summary type="html">Reactions: public 81 / positive 81&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sloan&quot;&gt;Sloan the DEV Moderator&lt;/a&gt;&lt;br/&gt;Published: 2026-10-28T13:00:00Z&lt;br/&gt;Tags: welcome&lt;br/&gt;Description: Leave a comment below to introduce yourself! You can talk about what brought you here, what you&apos;re...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5160772</id>
+    <title>I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈</title>
+    <link rel="alternate" href="https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d"/>
+    <updated>2026-12-04T11:36:26+00:00</updated>
+    <summary type="html">Reactions: public 80 / positive 80&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/effessdev&quot;&gt;EffessDev&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T11:36:26Z&lt;br/&gt;Tags: ai, opensource, productivity, agents&lt;br/&gt;Description: Here&apos;s a simplified look at what happens behind the scenes when an AI agent works:   You type a...</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:5093834</id>
     <title>I turned my GitHub contribution graph into a Bloomberg-style trading terminal</title>
     <link rel="alternate" href="https://dev.to/necoz/i-turned-my-github-contribution-graph-into-a-bloomberg-style-trading-terminal-31eh"/>
     <updated>2026-11-22T13:11:31+00:00</updated>
     <summary type="html">Reactions: public 80 / positive 80&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hanzla&quot;&gt;Hanzla Baig&lt;/a&gt;&lt;br/&gt;Published: 2026-11-22T13:01:22Z&lt;br/&gt;Tags: discuss, github, webdev, programming&lt;br/&gt;Description: TL;DR: Your green contribution squares are a heatmap. I wanted a chart. So I built...</summary>
+  </entry>
+  <entry>
+    <id>tag:dev.to,2026:5174976</id>
+    <title>Make Bash fast with the JIT off: a 48-hour race in 26 slow languages</title>
+    <link rel="alternate" href="https://dev.to/hackathon_raptors/make-bash-fast-with-the-jit-off-a-48-hour-race-in-26-slow-languages-1pon"/>
+    <updated>2026-12-03T10:32:45+00:00</updated>
+    <summary type="html">Reactions: public 79 / positive 79&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hackathon_raptors&quot;&gt;Hackathon Raptors&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T10:29:44Z&lt;br/&gt;Tags: hackathon, performance, programming, challenge&lt;br/&gt;Description: Most speed contests let you pick the fastest tool. Speed Demon Part II takes the tool away. You get...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5068712</id>
@@ -964,6 +978,13 @@
     <link rel="alternate" href="https://dev.to/hemapriya_kanagala/dev-pet-corner-5-show-us-your-pets-dao"/>
     <updated>2026-11-08T16:42:05+00:00</updated>
     <summary type="html">Reactions: public 78 / positive 78&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hemapriya_kanagala&quot;&gt;Hemapriya Kanagala&lt;/a&gt;&lt;br/&gt;Published: 2026-11-08T16:41:51Z&lt;br/&gt;Tags: discuss, community, watercooler, pets&lt;br/&gt;Description: TL;DR  DEV Pet Corner is back for another Sunday! It&apos;s a weekly series where we take a little break...</summary>
+  </entry>
+  <entry>
+    <id>tag:dev.to,2026:5140828</id>
+    <title>Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It&apos;s 255.</title>
+    <link rel="alternate" href="https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"/>
+    <updated>2026-11-30T01:30:11+00:00</updated>
+    <summary type="html">Reactions: public 77 / positive 77&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/earlgreyhot1701d&quot;&gt;Earl Grey&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T19:08:58Z&lt;br/&gt;Tags: ai, discuss, programming, beginners&lt;br/&gt;Description: Math says always. Code says until it doesn&apos;t.   TL;DR: I read a WIRED story about using math to prove...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5004759</id>
@@ -999,13 +1020,6 @@
     <link rel="alternate" href="https://is-kit.dev/guides/validate-unknown-without-schema-library"/>
     <updated>2026-10-14T15:35:25+00:00</updated>
     <summary type="html">Reactions: public 76 / positive 76&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/nyaomaru&quot;&gt;nyaomaru&lt;/a&gt;&lt;br/&gt;Published: 2026-10-14T15:35:25Z&lt;br/&gt;Tags: typescript, opensource, webdev, programming&lt;br/&gt;Description: Hoi hoi! 👋  I&apos;m @nyaomaru, a frontend engineer who is obsessed with gamba. 😸🦐  Recently, I was...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5140828</id>
-    <title>Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It&apos;s 255.</title>
-    <link rel="alternate" href="https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"/>
-    <updated>2026-11-30T01:30:11+00:00</updated>
-    <summary type="html">Reactions: public 75 / positive 75&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/earlgreyhot1701d&quot;&gt;Earl Grey&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T19:08:58Z&lt;br/&gt;Tags: ai, discuss, programming, beginners&lt;br/&gt;Description: Math says always. Code says until it doesn&apos;t.   TL;DR: I read a WIRED story about using math to prove...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:4943157</id>
@@ -1183,6 +1197,13 @@
     <summary type="html">Reactions: public 68 / positive 68&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/harsh2644&quot;&gt;Harsh &lt;/a&gt;&lt;br/&gt;Published: 2026-10-21T19:42:55Z&lt;br/&gt;Tags: ai, productivity, career, programming&lt;br/&gt;Description: I can generate a full authentication flow with a database schema, API routes, and unit tests in under...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5148939</id>
+    <title>2026 Developer Advent Calendars.</title>
+    <link rel="alternate" href="https://dev.to/jarvisscript/2026-developer-advent-calendars-djd"/>
+    <updated>2026-12-03T03:04:50+00:00</updated>
+    <summary type="html">Reactions: public 67 / positive 67&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/jarvisscript&quot;&gt;Chris Jarvis&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T20:29:53Z&lt;br/&gt;Tags: coding, learning, programming&lt;br/&gt;Description: Tomorrow is the first of December. It is time for the advent calendars. In recent years there been...</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:5103474</id>
     <title>Why Your AI Release Notes Hallucinate: The &quot;Why vs What&quot; Problem in Git History</title>
     <link rel="alternate" href="https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0"/>
@@ -1358,13 +1379,6 @@
     <summary type="html">Reactions: public 63 / positive 63&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sizzlebop&quot;&gt;Jessica Doering&lt;/a&gt;&lt;br/&gt;Published: 2026-10-16T01:06:09Z&lt;br/&gt;Tags: ai, programming, learning, discuss&lt;br/&gt;Description: I&apos;ve spent entire nights building something with AI, gotten a bunch of features working, and then...</summary>
   </entry>
   <entry>
-    <id>tag:dev.to,2026:5174976</id>
-    <title>Make Bash fast with the JIT off: a 48-hour race in 26 slow languages</title>
-    <link rel="alternate" href="https://dev.to/hackathon_raptors/make-bash-fast-with-the-jit-off-a-48-hour-race-in-26-slow-languages-1pon"/>
-    <updated>2026-12-03T10:32:45+00:00</updated>
-    <summary type="html">Reactions: public 62 / positive 62&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hackathon_raptors&quot;&gt;Hackathon Raptors&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T10:29:44Z&lt;br/&gt;Tags: hackathon, performance, programming, challenge&lt;br/&gt;Description: Most speed contests let you pick the fastest tool. Speed Demon Part II takes the tool away. You get...</summary>
-  </entry>
-  <entry>
     <id>tag:dev.to,2026:5132252</id>
     <title>Writing Is Really Fun, But My Luck Had Other Plans 🐿</title>
     <link rel="alternate" href="https://dev.to/thethirdcup/writing-is-really-fun-but-my-luck-had-other-plans-493m"/>
@@ -1391,19 +1405,5 @@
     <link rel="alternate" href="https://dev.to/annavi11arrea1/8-am-thoughts-word-press-security-and-legacy-mn5"/>
     <updated>2026-11-11T15:47:53+00:00</updated>
     <summary type="html">Reactions: public 62 / positive 62&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/annavi11arrea1&quot;&gt;Anna Villarreal&lt;/a&gt;&lt;br/&gt;Published: 2026-11-11T15:47:53Z&lt;br/&gt;Tags: webdev, wordpress, security, beginners&lt;br/&gt;Description: Word Press was released in the fantastic world of 2003, before 5G, wifi-7, and meta glasses.  I have...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5013723</id>
-    <title>Does Sharing Devlogs Put Your Game Ideas at Risk?</title>
-    <link rel="alternate" href="https://dev.to/startupcafe/does-sharing-devlogs-put-your-game-ideas-at-risk-ba1"/>
-    <updated>2026-11-11T01:52:42+00:00</updated>
-    <summary type="html">Reactions: public 62 / positive 62&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/mt_indiedev&quot;&gt;MT Indie Dev&lt;/a&gt;&lt;br/&gt;Published: 2026-11-11T01:52:42Z&lt;br/&gt;Tags: programming, development, devlogs, gamedev&lt;br/&gt;Description: As a solo game developer, I enjoy sharing what I’m building. There is something satisfying about...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:4978861</id>
-    <title>AI model prices compared: Runway, fal, official APIs and Callirra</title>
-    <link rel="alternate" href="https://callirra.com/guides/comparisons/ai-model-price-comparison-2026"/>
-    <updated>2026-11-05T02:47:22+00:00</updated>
-    <summary type="html">Reactions: public 62 / positive 62&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/chet103cc&quot;&gt;chet100&lt;/a&gt;&lt;br/&gt;Published: 2026-11-05T02:47:22Z&lt;br/&gt;Tags: ai, api, productivity, video&lt;br/&gt;Description: Answer: on matched specifications checked 25 October 2026, Nano Banana 2.1 at 4K costs $0.05 here...</summary>
   </entry>
 </feed>
