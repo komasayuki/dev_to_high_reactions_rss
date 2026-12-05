@@ -1,27 +1,6 @@
 {
   "items": [
     {
-      "key": "4180923",
-      "id": 4180923,
-      "canonical_url": "https://dev.to/ale3oula/confident-isnt-accurate-how-ai-hallucinations-actually-work-4djo",
-      "url": "https://dev.to/ale3oula/confident-isnt-accurate-how-ai-hallucinations-actually-work-4djo",
-      "title": "Confident Isn't Accurate: How AI Hallucinations Actually Work",
-      "description": "AI is moving relatively fast, despite being slow down. Yes, it feels like there's a new concept to...",
-      "published_timestamp": "2026-09-29T17:11:47Z",
-      "published_at": "2026-09-29T17:11:47Z",
-      "edited_at": null,
-      "public_reactions_count": 32,
-      "positive_reactions_count": 32,
-      "tag_list": [
-        "ai",
-        "programming",
-        "beginners"
-      ],
-      "user_name": "Alexandra",
-      "user_username": "ale3oula",
-      "last_seen": "2026-10-06T16:46:45.383733621+00:00"
-    },
-    {
       "key": "4222221",
       "id": 4222221,
       "canonical_url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
@@ -263,28 +242,6 @@
       "last_seen": "2026-10-07T08:34:20.683583204+00:00"
     },
     {
-      "key": "4765088",
-      "id": 4765088,
-      "canonical_url": "https://dev.to/aws-builders/ai-agent-governance-on-aws-block-agents-prove-eu-ai-act-compliance-1829",
-      "url": "https://dev.to/aws-builders/ai-agent-governance-on-aws-block-agents-prove-eu-ai-act-compliance-1829",
-      "title": "AI Agent Governance on AWS: Block Agents, Prove EU AI Act Compliance",
-      "description": "I built a synthetic multi-agent loan crew on Amazon Bedrock and made Traccia hard-block a runaway agent, redact applicant PII across every sub-agent, and export EU AI Act audit evidence. Two of my three governance policies blocked nothing - and not because I misconfigured them. Why is the useful part.",
-      "published_timestamp": "2026-09-29T13:27:38Z",
-      "published_at": "2026-09-29T13:27:38Z",
-      "edited_at": "2026-09-29T15:13:08Z",
-      "public_reactions_count": 57,
-      "positive_reactions_count": 57,
-      "tag_list": [
-        "aws",
-        "ai",
-        "governance",
-        "discuss"
-      ],
-      "user_name": "Sarvar Nadaf",
-      "user_username": "sarvar_04",
-      "last_seen": "2026-10-06T10:07:45.723754081+00:00"
-    },
-    {
       "key": "4766339",
       "id": 4766339,
       "canonical_url": "https://dev.to/devteam/what-was-your-win-this-week-4jli",
@@ -381,72 +338,6 @@
       "user_name": "Anna Villarreal",
       "user_username": "annavi11arrea1",
       "last_seen": "2026-10-06T21:35:53.675243522+00:00"
-    },
-    {
-      "key": "4770773",
-      "id": 4770773,
-      "canonical_url": "https://dev.to/unitbuilds/i-finished-at-3am-337k",
-      "url": "https://dev.to/unitbuilds/i-finished-at-3am-337k",
-      "title": "I finished at 3am...",
-      "description": "So I've been doing the Wasmer hiring tasks. As expected, they grossly underestimated the time...",
-      "published_timestamp": "2026-09-29T10:46:35Z",
-      "published_at": "2026-09-29T10:46:35Z",
-      "edited_at": null,
-      "public_reactions_count": 39,
-      "positive_reactions_count": 39,
-      "tag_list": [
-        "ai",
-        "career",
-        "development",
-        "discuss"
-      ],
-      "user_name": "UnitBuilds",
-      "user_username": "unitbuilds",
-      "last_seen": "2026-10-06T10:07:45.723754081+00:00"
-    },
-    {
-      "key": "4772539",
-      "id": 4772539,
-      "canonical_url": "https://dev.to/hemapriya_kanagala/i-built-my-first-ai-agent-with-aws-agentcore-and-the-hardest-part-wasnt-the-ai-54lf",
-      "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-ai-agent-with-aws-agentcore-and-the-hardest-part-wasnt-the-ai-54lf",
-      "title": "I Built My First AI Agent With AWS AgentCore, and the Hardest Part Wasn't the AI",
-      "description": "TL;DR  I recently completed another project from Udacity's Future AWS Agent Engineer Nanodegree...",
-      "published_timestamp": "2026-09-29T15:44:51Z",
-      "published_at": "2026-09-29T15:44:51Z",
-      "edited_at": "2026-09-29T16:13:46Z",
-      "public_reactions_count": 107,
-      "positive_reactions_count": 107,
-      "tag_list": [
-        "discuss",
-        "aws",
-        "beginners",
-        "agents"
-      ],
-      "user_name": "Hemapriya Kanagala",
-      "user_username": "hemapriya_kanagala",
-      "last_seen": "2026-10-06T10:07:45.723754081+00:00"
-    },
-    {
-      "key": "4772565",
-      "id": 4772565,
-      "canonical_url": "https://dev.to/mikachu/ai-is-making-me-faster-i-dont-want-it-to-make-me-worse-3lc3",
-      "url": "https://dev.to/mikachu/ai-is-making-me-faster-i-dont-want-it-to-make-me-worse-3lc3",
-      "title": "AI Is Making Me Faster. I Don’t Want It to Make Me Worse.",
-      "description": "I use AI constantly when I code and when I write. I use it to research ideas, plan code, debug,...",
-      "published_timestamp": "2026-09-29T15:50:08Z",
-      "published_at": "2026-09-29T15:50:08Z",
-      "edited_at": null,
-      "public_reactions_count": 34,
-      "positive_reactions_count": 34,
-      "tag_list": [
-        "ai",
-        "programming",
-        "productivity",
-        "tutorial"
-      ],
-      "user_name": "Mika Flowers",
-      "user_username": "mikachu",
-      "last_seen": "2026-10-06T10:07:45.723754081+00:00"
     },
     {
       "key": "4774091",
@@ -722,8 +613,8 @@
       "published_timestamp": "2026-12-01T13:30:00Z",
       "published_at": "2026-12-01T13:30:00Z",
       "edited_at": null,
-      "public_reactions_count": 42,
-      "positive_reactions_count": 42,
+      "public_reactions_count": 43,
+      "positive_reactions_count": 43,
       "tag_list": [
         "ai",
         "agents",
@@ -732,7 +623,7 @@
       ],
       "user_name": "Julien Avezou",
       "user_username": "javz",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "4781665",
@@ -8067,7 +7958,7 @@
       ],
       "user_name": "Evelyn Lacerda",
       "user_username": "evelyndsl",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5017672",
@@ -8352,7 +8243,7 @@
       ],
       "user_name": "Nathan Tarbert",
       "user_username": "nathan_tarbert",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5026042",
@@ -9632,14 +9523,14 @@
       "published_timestamp": "2026-12-04T14:00:00Z",
       "published_at": "2026-12-04T14:00:00Z",
       "edited_at": null,
-      "public_reactions_count": 87,
-      "positive_reactions_count": 87,
+      "public_reactions_count": 92,
+      "positive_reactions_count": 92,
       "tag_list": [
         "weeklyretro"
       ],
       "user_name": "Jess Lee",
       "user_username": "jess",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5079085",
@@ -10195,8 +10086,8 @@
       "published_timestamp": "2026-11-30T15:11:00Z",
       "published_at": "2026-11-30T15:11:00Z",
       "edited_at": null,
-      "public_reactions_count": 34,
-      "positive_reactions_count": 34,
+      "public_reactions_count": 35,
+      "positive_reactions_count": 35,
       "tag_list": [
         "mcp",
         "typescript",
@@ -10205,7 +10096,7 @@
       ],
       "user_name": "Raju Dandigam",
       "user_username": "raju_dandigam",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5097388",
@@ -10759,8 +10650,8 @@
       "published_timestamp": "2026-12-02T13:12:41Z",
       "published_at": "2026-12-02T13:12:41Z",
       "edited_at": null,
-      "public_reactions_count": 42,
-      "positive_reactions_count": 42,
+      "public_reactions_count": 53,
+      "positive_reactions_count": 53,
       "tag_list": [
         "ai",
         "aws",
@@ -10769,7 +10660,7 @@
       ],
       "user_name": "Sarvar Nadaf",
       "user_username": "sarvar_04",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5115486",
@@ -10909,8 +10800,8 @@
       "published_timestamp": "2026-11-30T14:47:45Z",
       "published_at": "2026-11-30T14:47:45Z",
       "edited_at": "2026-12-01T15:03:42Z",
-      "public_reactions_count": 117,
-      "positive_reactions_count": 117,
+      "public_reactions_count": 118,
+      "positive_reactions_count": 118,
       "tag_list": [
         "discuss",
         "community",
@@ -10919,7 +10810,7 @@
       ],
       "user_name": "FrancisTRᴅᴇᴠ",
       "user_username": "francistrdev",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5120802",
@@ -11336,7 +11227,7 @@
       ],
       "user_name": "Hadil Ben Abdallah",
       "user_username": "hadil",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5139530",
@@ -11358,7 +11249,7 @@
       ],
       "user_name": "nyaomaru",
       "user_username": "nyaomaru",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5140828",
@@ -11380,7 +11271,7 @@
       ],
       "user_name": "Earl Grey",
       "user_username": "earlgreyhot1701d",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5144985",
@@ -11402,7 +11293,7 @@
       ],
       "user_name": "Hemapriya Kanagala",
       "user_username": "hemapriya_kanagala",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5145237",
@@ -11490,7 +11381,7 @@
       ],
       "user_name": "Antonio ",
       "user_username": "antonioprosperi2svg",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5146876",
@@ -11502,8 +11393,8 @@
       "published_timestamp": "2026-11-30T08:33:45Z",
       "published_at": "2026-11-30T08:33:45Z",
       "edited_at": null,
-      "public_reactions_count": 249,
-      "positive_reactions_count": 249,
+      "public_reactions_count": 252,
+      "positive_reactions_count": 252,
       "tag_list": [
         "discuss",
         "career",
@@ -11512,7 +11403,7 @@
       ],
       "user_name": "Sylwia Laskowska",
       "user_username": "sylwia-lask",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5147006",
@@ -11524,8 +11415,8 @@
       "published_timestamp": "2026-12-01T16:30:00Z",
       "published_at": "2026-12-01T16:30:00Z",
       "edited_at": null,
-      "public_reactions_count": 57,
-      "positive_reactions_count": 57,
+      "public_reactions_count": 58,
+      "positive_reactions_count": 58,
       "tag_list": [
         "ai",
         "security",
@@ -11534,7 +11425,7 @@
       ],
       "user_name": "𝗝𝗼𝗵𝗻",
       "user_username": "johnnylemonny",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5147135",
@@ -11556,7 +11447,7 @@
       ],
       "user_name": "𝗝𝗼𝗵𝗻",
       "user_username": "johnnylemonny",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5147322",
@@ -11578,7 +11469,7 @@
       ],
       "user_name": "xbill",
       "user_username": "xbill",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5148939",
@@ -11590,8 +11481,8 @@
       "published_timestamp": "2026-11-30T20:29:53Z",
       "published_at": "2026-11-30T20:29:53Z",
       "edited_at": "2026-12-03T03:04:50Z",
-      "public_reactions_count": 73,
-      "positive_reactions_count": 73,
+      "public_reactions_count": 76,
+      "positive_reactions_count": 76,
       "tag_list": [
         "coding",
         "learning",
@@ -11599,7 +11490,7 @@
       ],
       "user_name": "Chris Jarvis",
       "user_username": "jarvisscript",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5151123",
@@ -11621,7 +11512,7 @@
       ],
       "user_name": "xulingfeng",
       "user_username": "xulingfeng",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5151758",
@@ -11643,7 +11534,7 @@
       ],
       "user_name": "Prasoon  Jadon ",
       "user_username": "pjdeveloper896",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5152665",
@@ -11685,7 +11576,7 @@
       ],
       "user_name": "Sᴛᴀʀ⭐",
       "user_username": "star123",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5153516",
@@ -11697,8 +11588,8 @@
       "published_timestamp": "2026-11-30T17:18:12Z",
       "published_at": "2026-11-30T17:18:12Z",
       "edited_at": null,
-      "public_reactions_count": 39,
-      "positive_reactions_count": 39,
+      "public_reactions_count": 44,
+      "positive_reactions_count": 44,
       "tag_list": [
         "discuss",
         "sideprojects",
@@ -11706,7 +11597,7 @@
       ],
       "user_name": "Abdullah Naseer",
       "user_username": "userxnom",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5153559",
@@ -11718,8 +11609,8 @@
       "published_timestamp": "2026-11-30T18:12:02Z",
       "published_at": "2026-11-30T18:12:02Z",
       "edited_at": null,
-      "public_reactions_count": 100,
-      "positive_reactions_count": 100,
+      "public_reactions_count": 109,
+      "positive_reactions_count": 109,
       "tag_list": [
         "ai",
         "webdev",
@@ -11728,7 +11619,7 @@
       ],
       "user_name": "Aliaksei Zelianouski",
       "user_username": "hiper2d",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5153695",
@@ -11740,8 +11631,8 @@
       "published_timestamp": "2026-12-02T17:50:13Z",
       "published_at": "2026-12-02T17:50:13Z",
       "edited_at": null,
-      "public_reactions_count": 129,
-      "positive_reactions_count": 129,
+      "public_reactions_count": 131,
+      "positive_reactions_count": 131,
       "tag_list": [
         "typescript",
         "opensource",
@@ -11750,7 +11641,7 @@
       ],
       "user_name": "nyaomaru",
       "user_username": "nyaomaru",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5157245",
@@ -11772,7 +11663,7 @@
       ],
       "user_name": "CatNight A",
       "user_username": "acatnigh",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5159322",
@@ -11792,7 +11683,7 @@
       ],
       "user_name": "Pratyush Ranjan Roul",
       "user_username": "pratyush_ranjan_roul",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5159371",
@@ -11814,7 +11705,7 @@
       ],
       "user_name": "Hanzla Baig",
       "user_username": "hanzla",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5160281",
@@ -11826,8 +11717,8 @@
       "published_timestamp": "2026-12-01T14:47:06Z",
       "published_at": "2026-12-01T14:47:06Z",
       "edited_at": null,
-      "public_reactions_count": 47,
-      "positive_reactions_count": 47,
+      "public_reactions_count": 53,
+      "positive_reactions_count": 53,
       "tag_list": [
         "ai",
         "agents",
@@ -11836,7 +11727,7 @@
       ],
       "user_name": "Anis Meziani",
       "user_username": "anis_meziani_52aab42304a8",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5160772",
@@ -11848,8 +11739,8 @@
       "published_timestamp": "2026-12-04T11:36:26Z",
       "published_at": "2026-12-04T11:36:26Z",
       "edited_at": null,
-      "public_reactions_count": 93,
-      "positive_reactions_count": 93,
+      "public_reactions_count": 95,
+      "positive_reactions_count": 95,
       "tag_list": [
         "ai",
         "opensource",
@@ -11858,7 +11749,7 @@
       ],
       "user_name": "EffessDev",
       "user_username": "effessdev",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5161175",
@@ -11880,7 +11771,7 @@
       ],
       "user_name": "Ananya Soni",
       "user_username": "aisovereign",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5161310",
@@ -11900,7 +11791,7 @@
       ],
       "user_name": "Divya",
       "user_username": "divya2009",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5162523",
@@ -11922,7 +11813,7 @@
       ],
       "user_name": "Antonio ",
       "user_username": "antonioprosperi2svg",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5168317",
@@ -11934,8 +11825,8 @@
       "published_timestamp": "2026-12-02T15:10:40Z",
       "published_at": "2026-12-02T15:10:40Z",
       "edited_at": "2026-12-02T15:52:55Z",
-      "public_reactions_count": 41,
-      "positive_reactions_count": 41,
+      "public_reactions_count": 45,
+      "positive_reactions_count": 45,
       "tag_list": [
         "node",
         "bullmq",
@@ -11944,7 +11835,7 @@
       ],
       "user_name": "Shubhra Pokhariya",
       "user_username": "shubhradev",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5170970",
@@ -11966,7 +11857,7 @@
       ],
       "user_name": "Antonio ",
       "user_username": "antonioprosperi2svg",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5171506",
@@ -11988,7 +11879,7 @@
       ],
       "user_name": "Anna Villarreal",
       "user_username": "annavi11arrea1",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5174043",
@@ -12000,8 +11891,8 @@
       "published_timestamp": "2026-12-03T09:14:18Z",
       "published_at": "2026-12-03T09:14:18Z",
       "edited_at": "2026-12-03T11:24:13Z",
-      "public_reactions_count": 107,
-      "positive_reactions_count": 107,
+      "public_reactions_count": 112,
+      "positive_reactions_count": 112,
       "tag_list": [
         "discuss",
         "career",
@@ -12010,7 +11901,7 @@
       ],
       "user_name": "xulingfeng",
       "user_username": "xulingfeng",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5174976",
@@ -12022,8 +11913,8 @@
       "published_timestamp": "2026-12-03T10:29:44Z",
       "published_at": "2026-12-03T10:29:44Z",
       "edited_at": "2026-12-03T10:32:45Z",
-      "public_reactions_count": 96,
-      "positive_reactions_count": 96,
+      "public_reactions_count": 118,
+      "positive_reactions_count": 118,
       "tag_list": [
         "hackathon",
         "performance",
@@ -12032,7 +11923,7 @@
       ],
       "user_name": "Hackathon Raptors",
       "user_username": "hackathon_raptors",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5176728",
@@ -12044,8 +11935,8 @@
       "published_timestamp": "2026-12-03T15:40:37Z",
       "published_at": "2026-12-03T15:40:37Z",
       "edited_at": null,
-      "public_reactions_count": 37,
-      "positive_reactions_count": 37,
+      "public_reactions_count": 38,
+      "positive_reactions_count": 38,
       "tag_list": [
         "ai",
         "googlecloud",
@@ -12054,7 +11945,7 @@
       ],
       "user_name": "Patrick Kelly",
       "user_username": "patrickjohnkelly",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5176800",
@@ -12074,7 +11965,7 @@
       ],
       "user_name": "Shruti Shahi",
       "user_username": "mestonecold",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5181773",
@@ -12086,8 +11977,8 @@
       "published_timestamp": "2026-12-04T07:35:33Z",
       "published_at": "2026-12-04T07:35:33Z",
       "edited_at": null,
-      "public_reactions_count": 39,
-      "positive_reactions_count": 39,
+      "public_reactions_count": 40,
+      "positive_reactions_count": 40,
       "tag_list": [
         "ai",
         "claude",
@@ -12095,7 +11986,7 @@
       ],
       "user_name": "Manly Beach Labs",
       "user_username": "manlybeachlabs",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5181781",
@@ -12117,7 +12008,7 @@
       ],
       "user_name": "Sᴛᴀʀ⭐",
       "user_username": "star123",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5182724",
@@ -12139,7 +12030,7 @@
       ],
       "user_name": "csm",
       "user_username": "csm18",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5184591",
@@ -12150,9 +12041,9 @@
       "description": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a...",
       "published_timestamp": "2026-12-04T15:01:10Z",
       "published_at": "2026-12-04T15:01:10Z",
-      "edited_at": "2026-12-04T15:12:04Z",
-      "public_reactions_count": 46,
-      "positive_reactions_count": 46,
+      "edited_at": "2026-12-05T10:42:51Z",
+      "public_reactions_count": 47,
+      "positive_reactions_count": 47,
       "tag_list": [
         "mcp",
         "claude",
@@ -12161,7 +12052,7 @@
       ],
       "user_name": "QuantumTechCoder",
       "user_username": "quantumtechcoder",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5184648",
@@ -12173,8 +12064,8 @@
       "published_timestamp": "2026-12-04T14:52:50Z",
       "published_at": "2026-12-04T14:52:50Z",
       "edited_at": "2026-12-04T14:55:08Z",
-      "public_reactions_count": 31,
-      "positive_reactions_count": 31,
+      "public_reactions_count": 32,
+      "positive_reactions_count": 32,
       "tag_list": [
         "discuss",
         "api",
@@ -12183,7 +12074,7 @@
       ],
       "user_name": "Shubhra Pokhariya",
       "user_username": "shubhradev",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5185234",
@@ -12204,7 +12095,7 @@
       ],
       "user_name": "Jem",
       "user_username": "heyitsjem",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5185286",
@@ -12216,8 +12107,8 @@
       "published_timestamp": "2026-12-04T17:14:11Z",
       "published_at": "2026-12-04T17:14:11Z",
       "edited_at": null,
-      "public_reactions_count": 66,
-      "positive_reactions_count": 66,
+      "public_reactions_count": 72,
+      "positive_reactions_count": 72,
       "tag_list": [
         "ai",
         "womenintech",
@@ -12226,7 +12117,7 @@
       ],
       "user_name": "Jess Lee",
       "user_username": "jess",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     },
     {
       "key": "5185831",
@@ -12238,8 +12129,8 @@
       "published_timestamp": "2026-12-04T18:28:40Z",
       "published_at": "2026-12-04T18:28:40Z",
       "edited_at": "2026-12-04T18:44:45Z",
-      "public_reactions_count": 78,
-      "positive_reactions_count": 78,
+      "public_reactions_count": 82,
+      "positive_reactions_count": 82,
       "tag_list": [
         "discuss",
         "community",
@@ -12248,7 +12139,51 @@
       ],
       "user_name": "Hemapriya Kanagala",
       "user_username": "hemapriya_kanagala",
-      "last_seen": "2026-12-05T07:31:05.162503071+00:00"
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
+    },
+    {
+      "key": "5189484",
+      "id": 5189484,
+      "canonical_url": "https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8",
+      "url": "https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8",
+      "title": "I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here’s How H-Code Works.",
+      "description": "I just spent the last 5 hours building a programming language.   I didn't use a laptop. I didn't use...",
+      "published_timestamp": "2026-12-05T09:04:17Z",
+      "published_at": "2026-12-05T09:04:17Z",
+      "edited_at": "2026-12-05T09:13:11Z",
+      "public_reactions_count": 33,
+      "positive_reactions_count": 33,
+      "tag_list": [
+        "c",
+        "opensource",
+        "buildinpublic",
+        "assembly"
+      ],
+      "user_name": "Harun - solo dev ",
+      "user_username": "koda2026",
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
+    },
+    {
+      "key": "5190773",
+      "id": 5190773,
+      "canonical_url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+      "description": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...",
+      "published_timestamp": "2026-12-05T12:22:36Z",
+      "published_at": "2026-12-05T12:22:36Z",
+      "edited_at": null,
+      "public_reactions_count": 43,
+      "positive_reactions_count": 43,
+      "tag_list": [
+        "ai",
+        "buildinpublic",
+        "opensource",
+        "javascript"
+      ],
+      "user_name": "Puneet Kumar Mishra",
+      "user_username": "puneetkumar2010",
+      "last_seen": "2026-12-05T17:05:41.984789810+00:00"
     }
   ]
 }
