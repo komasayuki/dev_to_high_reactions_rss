@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/dev_to_high_reactions_rss/feed.xml</id>
   <title>DEV Top filtered</title>
-  <updated>2026-12-17T18:57:44+00:00</updated>
+  <updated>2026-12-18T07:00:12+00:00</updated>
   <link rel="self" href="https://komasayuki.github.io/dev_to_high_reactions_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/dev_to_high_reactions_rss/index.html"/>
   <subtitle>DEV Top articles filtered by reactions threshold</subtitle>
@@ -91,6 +91,13 @@
     <summary type="html">Reactions: public 201 / positive 201&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sylwia-lask&quot;&gt;Sylwia Laskowska&lt;/a&gt;&lt;br/&gt;Published: 2026-10-14T07:05:48Z&lt;br/&gt;Tags: ai, react, javascript, webdev&lt;br/&gt;Description: Are AI models running directly in the browser finally good enough to use in production? Let&apos;s find...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5243454</id>
+    <title>Nobody Talks About the Boring Parts of Being a Developer</title>
+    <link rel="alternate" href="https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3"/>
+    <updated>2026-12-15T10:07:59+00:00</updated>
+    <summary type="html">Reactions: public 194 / positive 194&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hadil&quot;&gt;Hadil Ben Abdallah&lt;/a&gt;&lt;br/&gt;Published: 2026-12-15T09:11:23Z&lt;br/&gt;Tags: programming, discuss, webdev, rust&lt;br/&gt;Description: We talk a lot about the exciting parts of software development. Building applications, solving...</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:5211477</id>
     <title>Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)</title>
     <link rel="alternate" href="https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1"/>
@@ -175,6 +182,13 @@
     <summary type="html">Reactions: public 155 / positive 155&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/georgekobaidze&quot;&gt;Giorgi Kobaidze&lt;/a&gt;&lt;br/&gt;Published: 2026-11-04T17:11:22Z&lt;br/&gt;Tags: community, beginners, writing, discuss&lt;br/&gt;Description: ⚡ In a hurry? Skip straight to the rules ⚡           Don&apos;t Make the Same Mistake I Did   I have...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5276404</id>
+    <title>Will MCP Apps Kill the Web? Let&apos;s Find Out (Live Demo🚀)</title>
+    <link rel="alternate" href="https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2"/>
+    <updated>2026-12-16T08:37:07+00:00</updated>
+    <summary type="html">Reactions: public 154 / positive 154&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sylwia-lask&quot;&gt;Sylwia Laskowska&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T08:37:07Z&lt;br/&gt;Tags: ai, mcp, agents, webdev&lt;br/&gt;Description: Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:4998424</id>
     <title>The C Trilogy: How Dennis Ritchie, Bjarne Stroustrup, and Anders Hejlsberg Built the Modern World 🏛️</title>
     <link rel="alternate" href="https://dev.to/devengers/the-c-trilogy-how-dennis-ritchie-bjarne-stroustrup-and-anders-hejlsberg-built-the-modern-world-1onp"/>
@@ -231,25 +245,11 @@
     <summary type="html">Reactions: public 146 / positive 146&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/adamthedeveloper&quot;&gt;Adam - The Developer ✨&lt;/a&gt;&lt;br/&gt;Published: 2026-10-22T04:31:09Z&lt;br/&gt;Tags: ai, discuss, career, programming&lt;br/&gt;Description: I&apos;ve had this conversation more times than I&apos;d like to admit.  I raise a technical question in a...</summary>
   </entry>
   <entry>
-    <id>tag:dev.to,2026:5243454</id>
-    <title>Nobody Talks About the Boring Parts of Being a Developer</title>
-    <link rel="alternate" href="https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3"/>
-    <updated>2026-12-15T10:07:59+00:00</updated>
-    <summary type="html">Reactions: public 145 / positive 145&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hadil&quot;&gt;Hadil Ben Abdallah&lt;/a&gt;&lt;br/&gt;Published: 2026-12-15T09:11:23Z&lt;br/&gt;Tags: programming, discuss, webdev, rust&lt;br/&gt;Description: We talk a lot about the exciting parts of software development. Building applications, solving...</summary>
-  </entry>
-  <entry>
     <id>tag:dev.to,2026:5190773</id>
     <title>I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You</title>
     <link rel="alternate" href="https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn"/>
     <updated>2026-12-05T12:22:36+00:00</updated>
     <summary type="html">Reactions: public 145 / positive 145&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/puneetkumar2010&quot;&gt;Puneet Kumar Mishra&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T12:22:36Z&lt;br/&gt;Tags: ai, buildinpublic, opensource, javascript&lt;br/&gt;Description: Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn&apos;t want...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5276404</id>
-    <title>Will MCP Apps Kill the Web? Let&apos;s Find Out (Live Demo🚀)</title>
-    <link rel="alternate" href="https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2"/>
-    <updated>2026-12-16T08:37:07+00:00</updated>
-    <summary type="html">Reactions: public 144 / positive 144&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sylwia-lask&quot;&gt;Sylwia Laskowska&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T08:37:07Z&lt;br/&gt;Tags: ai, mcp, agents, webdev&lt;br/&gt;Description: Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:4977112</id>
@@ -469,6 +469,13 @@
     <summary type="html">Reactions: public 119 / positive 119&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/xulingfeng&quot;&gt;xulingfeng&lt;/a&gt;&lt;br/&gt;Published: 2026-11-19T03:35:10Z&lt;br/&gt;Tags: discuss, ai, career, programming&lt;br/&gt;Description: Know When to Walk Away  The Thirty-Six Stratagems, Stratagem 36               Open as Usual   When...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5260999</id>
+    <title>How I Run Two Free Products With 25k+ Users on a $20 Bill</title>
+    <link rel="alternate" href="https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00"/>
+    <updated>2026-12-17T06:00:40+00:00</updated>
+    <summary type="html">Reactions: public 118 / positive 118&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/varshithvhegde&quot;&gt;Varshith V Hegde&lt;/a&gt;&lt;br/&gt;Published: 2026-12-14T09:15:43Z&lt;br/&gt;Tags: webdev, productivity, opensource, beginners&lt;br/&gt;Description: SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:5216285</id>
     <title>Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀</title>
     <link rel="alternate" href="https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i"/>
@@ -537,13 +544,6 @@
     <link rel="alternate" href="https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0"/>
     <updated>2026-11-29T14:14:24+00:00</updated>
     <summary type="html">Reactions: public 115 / positive 115&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hemapriya_kanagala&quot;&gt;Hemapriya Kanagala&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T14:14:24Z&lt;br/&gt;Tags: discuss, community, watercooler, pets&lt;br/&gt;Description: TL;DR  DEV Pet Corner is back for another Sunday! It&apos;s a weekly series where we take a little break...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5260999</id>
-    <title>How I Run Two Free Products With 25k+ Users on a $20 Bill</title>
-    <link rel="alternate" href="https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00"/>
-    <updated>2026-12-17T06:00:40+00:00</updated>
-    <summary type="html">Reactions: public 114 / positive 114&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/varshithvhegde&quot;&gt;Varshith V Hegde&lt;/a&gt;&lt;br/&gt;Published: 2026-12-14T09:15:43Z&lt;br/&gt;Tags: webdev, productivity, opensource, beginners&lt;br/&gt;Description: SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:4943128</id>
@@ -714,6 +714,13 @@
     <summary type="html">Reactions: public 100 / positive 100&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hadil&quot;&gt;Hadil Ben Abdallah&lt;/a&gt;&lt;br/&gt;Published: 2026-11-02T09:05:46Z&lt;br/&gt;Tags: programming, react, vue, angular&lt;br/&gt;Description: An open-source data grid can look impressive with 1,000 rows and still struggle when your application...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5193794</id>
+    <title>Securing a TypeScript MCP Server with Keycloak and OAuth 2.0</title>
+    <link rel="alternate" href="https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka"/>
+    <updated>2026-12-14T09:05:10+00:00</updated>
+    <summary type="html">Reactions: public 99 / positive 99&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hadil&quot;&gt;Hadil Ben Abdallah&lt;/a&gt;&lt;br/&gt;Published: 2026-12-14T09:05:10Z&lt;br/&gt;Tags: keycloak, mcp, oauth, backend&lt;br/&gt;Description: Securing an MCP server with OAuth is an important step when an AI agent needs access to tools that...</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:5202112</id>
     <title>Every Experiment Led Me Here</title>
     <link rel="alternate" href="https://dev.to/devengers/every-experiment-led-me-here-54mg"/>
@@ -740,6 +747,13 @@
     <link rel="alternate" href="https://dev.to/thethirdcup/the-third-cup-less-is-more-2005"/>
     <updated>2026-12-17T06:00:57+00:00</updated>
     <summary type="html">Reactions: public 98 / positive 98&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/xulingfeng&quot;&gt;xulingfeng&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T06:00:57Z&lt;br/&gt;Tags: discuss, ai, programming, writing&lt;br/&gt;Description: When Every Fix Adds Another Rule, Perhaps It&apos;s Time to Let Something Go.     Lena arrived earlier...</summary>
+  </entry>
+  <entry>
+    <id>tag:dev.to,2026:5264967</id>
+    <title>Top 7 Featured DEV Posts of the Week</title>
+    <link rel="alternate" href="https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91"/>
+    <updated>2026-12-15T13:00:00+00:00</updated>
+    <summary type="html">Reactions: public 97 / positive 97&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/heyitsjem&quot;&gt;Jem&lt;/a&gt;&lt;br/&gt;Published: 2026-12-15T13:00:00Z&lt;br/&gt;Tags: top7, discuss&lt;br/&gt;Description: Welcome to this week&apos;s Top 7, where the DEV editorial team handpicks their favorite posts from the...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5218446</id>
@@ -838,13 +852,6 @@
     <link rel="alternate" href="https://dev.to/james_anderson_h/somewhere-coding-stopped-being-allowed-to-be-fun-14pe"/>
     <updated>2026-10-20T05:35:46+00:00</updated>
     <summary type="html">Reactions: public 93 / positive 93&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/james_anderson_h&quot;&gt;James Anderson&lt;/a&gt;&lt;br/&gt;Published: 2026-10-20T05:35:46Z&lt;br/&gt;Tags: career, discuss, ai, mentalhealth&lt;br/&gt;Description: Somewhere in the last couple of years, a strange feeling crept in, and I don&apos;t think I&apos;m the only one...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5264967</id>
-    <title>Top 7 Featured DEV Posts of the Week</title>
-    <link rel="alternate" href="https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91"/>
-    <updated>2026-12-15T13:00:00+00:00</updated>
-    <summary type="html">Reactions: public 92 / positive 92&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/heyitsjem&quot;&gt;Jem&lt;/a&gt;&lt;br/&gt;Published: 2026-12-15T13:00:00Z&lt;br/&gt;Tags: top7, discuss&lt;br/&gt;Description: Welcome to this week&apos;s Top 7, where the DEV editorial team handpicks their favorite posts from the...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5185286</id>
@@ -959,6 +966,20 @@
     <summary type="html">Reactions: public 86 / positive 86&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hemapriya_kanagala&quot;&gt;Hemapriya Kanagala&lt;/a&gt;&lt;br/&gt;Published: 2026-10-18T13:48:11Z&lt;br/&gt;Tags: discuss, community, watercooler, pets&lt;br/&gt;Description: TL;DR  DEV Pet Corner is back for another Sunday! It&apos;s a weekly series where we take a little break...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5296088</id>
+    <title>Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story</title>
+    <link rel="alternate" href="https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf"/>
+    <updated>2026-12-17T18:57:44+00:00</updated>
+    <summary type="html">Reactions: public 85 / positive 85&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/dj29&quot;&gt;Dhruv Jani&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T18:42:32Z&lt;br/&gt;Tags: devengers, devjournal, community, discuss&lt;br/&gt;Description: Very few life-changing arcs start with someone clicking on a programming meme in their Google Feed...</summary>
+  </entry>
+  <entry>
+    <id>tag:dev.to,2026:5282331</id>
+    <title>I Hit 10,000 Followers and 50,000 Reads! 🎉</title>
+    <link rel="alternate" href="https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0"/>
+    <updated>2026-12-16T11:10:45+00:00</updated>
+    <summary type="html">Reactions: public 85 / positive 85&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/akhourianmolkumar&quot;&gt;Akhouri Anmol Kumar&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T11:08:23Z&lt;br/&gt;Tags: community, motivation, beginners&lt;br/&gt;Description: I refreshed the page. Then I refreshed it again, because surely dev.to was broken.  It wasn&apos;t. 10,000...</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:5195669</id>
     <title>The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving</title>
     <link rel="alternate" href="https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg"/>
@@ -971,13 +992,6 @@
     <link rel="alternate" href="https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"/>
     <updated>2026-12-09T13:31:20+00:00</updated>
     <summary type="html">Reactions: public 85 / positive 85&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/heyitsjem&quot;&gt;Jem&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T19:19:45Z&lt;br/&gt;Tags: devchallenge, mlhacks, hackathon&lt;br/&gt;Description: November&apos;s MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5282331</id>
-    <title>I Hit 10,000 Followers and 50,000 Reads! 🎉</title>
-    <link rel="alternate" href="https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0"/>
-    <updated>2026-12-16T11:10:45+00:00</updated>
-    <summary type="html">Reactions: public 84 / positive 84&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/akhourianmolkumar&quot;&gt;Akhouri Anmol Kumar&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T11:08:23Z&lt;br/&gt;Tags: community, motivation, beginners&lt;br/&gt;Description: I refreshed the page. Then I refreshed it again, because surely dev.to was broken.  It wasn&apos;t. 10,000...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5170132</id>
@@ -1127,13 +1141,6 @@
     <summary type="html">Reactions: public 78 / positive 78&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hemapriya_kanagala&quot;&gt;Hemapriya Kanagala&lt;/a&gt;&lt;br/&gt;Published: 2026-11-08T16:41:51Z&lt;br/&gt;Tags: discuss, community, watercooler, pets&lt;br/&gt;Description: TL;DR  DEV Pet Corner is back for another Sunday! It&apos;s a weekly series where we take a little break...</summary>
   </entry>
   <entry>
-    <id>tag:dev.to,2026:5296088</id>
-    <title>Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story</title>
-    <link rel="alternate" href="https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf"/>
-    <updated>2026-12-17T18:57:44+00:00</updated>
-    <summary type="html">Reactions: public 77 / positive 77&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/dj29&quot;&gt;Dhruv Jani&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T18:42:32Z&lt;br/&gt;Tags: devengers, devjournal, community, discuss&lt;br/&gt;Description: Very few life-changing arcs start with someone clicking on a programming meme in their Google Feed...</summary>
-  </entry>
-  <entry>
     <id>tag:dev.to,2026:5140828</id>
     <title>Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It&apos;s 255.</title>
     <link rel="alternate" href="https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"/>
@@ -1146,6 +1153,13 @@
     <link rel="alternate" href="https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o"/>
     <updated>2026-11-09T13:57:43+00:00</updated>
     <summary type="html">Reactions: public 77 / positive 77&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/thebitforge&quot;&gt;TheBitForge&lt;/a&gt;&lt;br/&gt;Published: 2026-11-09T13:57:43Z&lt;br/&gt;Tags: discuss, ai, programming, career&lt;br/&gt;Description: Quick game. Open the launch post for any AI coding tool and count the verbs.  Generates. Refactors....</summary>
+  </entry>
+  <entry>
+    <id>tag:dev.to,2026:5244576</id>
+    <title>The DEV Gift Exchange</title>
+    <link rel="alternate" href="https://dev.to/javz/the-dev-gift-exchange-2ob8"/>
+    <updated>2026-12-14T12:51:47+00:00</updated>
+    <summary type="html">Reactions: public 76 / positive 76&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/javz&quot;&gt;Julien Avezou&lt;/a&gt;&lt;br/&gt;Published: 2026-12-14T12:51:47Z&lt;br/&gt;Tags: community, showdev, discuss, devto&lt;br/&gt;Description: At the office we are doing Secret Santa this year with my colleagues!  Secret Santa is a holiday...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5240328</id>
@@ -1183,13 +1197,6 @@
     <summary type="html">Reactions: public 76 / positive 76&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/nyaomaru&quot;&gt;nyaomaru&lt;/a&gt;&lt;br/&gt;Published: 2026-10-14T15:35:25Z&lt;br/&gt;Tags: typescript, opensource, webdev, programming&lt;br/&gt;Description: Hoi hoi! 👋  I&apos;m @nyaomaru, a frontend engineer who is obsessed with gamba. 😸🦐  Recently, I was...</summary>
   </entry>
   <entry>
-    <id>tag:dev.to,2026:5244576</id>
-    <title>The DEV Gift Exchange</title>
-    <link rel="alternate" href="https://dev.to/javz/the-dev-gift-exchange-2ob8"/>
-    <updated>2026-12-14T12:51:47+00:00</updated>
-    <summary type="html">Reactions: public 75 / positive 75&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/javz&quot;&gt;Julien Avezou&lt;/a&gt;&lt;br/&gt;Published: 2026-12-14T12:51:47Z&lt;br/&gt;Tags: community, showdev, discuss, devto&lt;br/&gt;Description: At the office we are doing Secret Santa this year with my colleagues!  Secret Santa is a holiday...</summary>
-  </entry>
-  <entry>
     <id>tag:dev.to,2026:4943157</id>
     <title>Welcome Thread - v403</title>
     <link rel="alternate" href="https://dev.to/sloan/welcome-thread-v403-1o39"/>
@@ -1202,6 +1209,13 @@
     <link rel="alternate" href="https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6"/>
     <updated>2026-11-12T09:16:54+00:00</updated>
     <summary type="html">Reactions: public 75 / positive 75&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hadil&quot;&gt;Hadil Ben Abdallah&lt;/a&gt;&lt;br/&gt;Published: 2026-11-12T09:16:54Z&lt;br/&gt;Tags: keycloak, saas, security, webdev&lt;br/&gt;Description: Enterprise SSO for B2B SaaS often becomes a requirement as your product attracts larger customers. A...</summary>
+  </entry>
+  <entry>
+    <id>tag:dev.to,2026:5182455</id>
+    <title>I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.</title>
+    <link rel="alternate" href="https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl"/>
+    <updated>2026-12-15T13:09:15+00:00</updated>
+    <summary type="html">Reactions: public 74 / positive 74&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sarvar_04&quot;&gt;Sarvar Nadaf&lt;/a&gt;&lt;br/&gt;Published: 2026-12-15T13:09:15Z&lt;br/&gt;Tags: aws, security, ai, devops&lt;br/&gt;Description: The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost.</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5137763</id>
@@ -1246,13 +1260,6 @@
     <summary type="html">Reactions: public 74 / positive 74&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/hadil&quot;&gt;Hadil Ben Abdallah&lt;/a&gt;&lt;br/&gt;Published: 2026-10-21T09:06:20Z&lt;br/&gt;Tags: programming, development, authentication, keycloak&lt;br/&gt;Description: Choosing between self-hosted and managed Keycloak affects more than where your identity service runs....</summary>
   </entry>
   <entry>
-    <id>tag:dev.to,2026:5284752</id>
-    <title>I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug</title>
-    <link rel="alternate" href="https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49"/>
-    <updated>2026-12-16T16:31:50+00:00</updated>
-    <summary type="html">Reactions: public 73 / positive 73&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/dj29&quot;&gt;Dhruv Jani&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T16:24:34Z&lt;br/&gt;Tags: webdev, threejs, python, buildinpublic&lt;br/&gt;Description: First upload went live on December 4. Less than two weeks later (12 days total), instead of editing...</summary>
-  </entry>
-  <entry>
     <id>tag:dev.to,2026:4999918</id>
     <title>Small Contributions Matter Too 🐈</title>
     <link rel="alternate" href="https://dev.to/necoz/small-contributions-matter-too-2j4"/>
@@ -1281,18 +1288,18 @@
     <summary type="html">Reactions: public 72 / positive 72&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/star123&quot;&gt;Sᴛᴀʀ⭐&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T14:22:35Z&lt;br/&gt;Tags: community, discuss, devto, showdev&lt;br/&gt;Description: 🌌 Cosmic Summary   Do you remember how beautiful this year was? It was great, you learned a...</summary>
   </entry>
   <entry>
+    <id>tag:dev.to,2026:5284752</id>
+    <title>I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug</title>
+    <link rel="alternate" href="https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49"/>
+    <updated>2026-12-16T16:31:50+00:00</updated>
+    <summary type="html">Reactions: public 72 / positive 72&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/dj29&quot;&gt;Dhruv Jani&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T16:24:34Z&lt;br/&gt;Tags: webdev, threejs, python, buildinpublic&lt;br/&gt;Description: First upload went live on December 4. Less than two weeks later (12 days total), instead of editing...</summary>
+  </entry>
+  <entry>
     <id>tag:dev.to,2026:5213376</id>
     <title>The Third Cup: 30 Seconds to Write, 3 Hours to Debug</title>
     <link rel="alternate" href="https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om"/>
     <updated>2026-12-08T10:07:41+00:00</updated>
     <summary type="html">Reactions: public 72 / positive 72&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/acatnigh&quot;&gt;CatNight A&lt;/a&gt;&lt;br/&gt;Published: 2026-12-08T10:07:41Z&lt;br/&gt;Tags: discuss, ai, productivity, beginners&lt;br/&gt;Description: Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5182455</id>
-    <title>I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.</title>
-    <link rel="alternate" href="https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl"/>
-    <updated>2026-12-15T13:09:15+00:00</updated>
-    <summary type="html">Reactions: public 71 / positive 71&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sarvar_04&quot;&gt;Sarvar Nadaf&lt;/a&gt;&lt;br/&gt;Published: 2026-12-15T13:09:15Z&lt;br/&gt;Tags: aws, security, ai, devops&lt;br/&gt;Description: The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost.</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5229743</id>
@@ -1314,6 +1321,13 @@
     <link rel="alternate" href="https://dev.to/maame-codes/localhost-is-a-lie-everything-uni-missed-about-real-world-tech-66n"/>
     <updated>2026-10-13T19:47:36+00:00</updated>
     <summary type="html">Reactions: public 71 / positive 71&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/maame-codes&quot;&gt;Maame Afua A. P. Fordjour &lt;/a&gt;&lt;br/&gt;Published: 2026-10-13T19:47:36Z&lt;br/&gt;Tags: career, watercooler, learning, webdev&lt;br/&gt;Description: Every CS student knows the drill. You get an assignment, write your code on your laptop using...</summary>
+  </entry>
+  <entry>
+    <id>tag:dev.to,2026:5009344</id>
+    <title>A Year in a Galaxy Far, Far Away...</title>
+    <link rel="alternate" href="https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj"/>
+    <updated>2026-12-18T07:00:12+00:00</updated>
+    <summary type="html">Reactions: public 70 / positive 70&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/gramli&quot;&gt;Daniel Balcarek&lt;/a&gt;&lt;br/&gt;Published: 2026-12-18T07:00:12Z&lt;br/&gt;Tags: community, watercooler&lt;br/&gt;Description: A long time ago, in a codebase far, far away...  For fifteen years, a Jedi Knight had protected the...</summary>
   </entry>
   <entry>
     <id>tag:dev.to,2026:5024680</id>
@@ -1391,19 +1405,5 @@
     <link rel="alternate" href="https://dev.to/chet103cc/writing-sound-into-a-kling-40-prompt-jjl"/>
     <updated>2026-11-16T13:04:41+00:00</updated>
     <summary type="html">Reactions: public 68 / positive 68&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/chet103cc&quot;&gt;chet100&lt;/a&gt;&lt;br/&gt;Published: 2026-11-16T13:04:41Z&lt;br/&gt;Tags: kling, ai, tutorial, productivity&lt;br/&gt;Description: Answer: Kling 4.0 in Callirra generates an audio track alongside the picture, and the prompt is the...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:4891584</id>
-    <title>AI Made Coding Cheaper. So Why Is Building Software Still So Expensive?</title>
-    <link rel="alternate" href="https://dev.to/harsh2644/ai-made-coding-cheaper-so-why-is-building-software-still-so-expensive-59m"/>
-    <updated>2026-10-21T19:42:55+00:00</updated>
-    <summary type="html">Reactions: public 68 / positive 68&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/harsh2644&quot;&gt;Harsh &lt;/a&gt;&lt;br/&gt;Published: 2026-10-21T19:42:55Z&lt;br/&gt;Tags: ai, productivity, career, programming&lt;br/&gt;Description: I can generate a full authentication flow with a database schema, API routes, and unit tests in under...</summary>
-  </entry>
-  <entry>
-    <id>tag:dev.to,2026:5115160</id>
-    <title>My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.</title>
-    <link rel="alternate" href="https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd"/>
-    <updated>2026-12-02T13:12:41+00:00</updated>
-    <summary type="html">Reactions: public 67 / positive 67&lt;br/&gt;Author: &lt;a href=&quot;https://dev.to/sarvar_04&quot;&gt;Sarvar Nadaf&lt;/a&gt;&lt;br/&gt;Published: 2026-12-02T13:12:41Z&lt;br/&gt;Tags: ai, aws, devops, discuss&lt;br/&gt;Description: I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them.</summary>
   </entry>
 </feed>
